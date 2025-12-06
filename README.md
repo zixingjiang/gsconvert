@@ -10,7 +10,7 @@ Starting with version 5.0, [NVIDIA Isaac Sim](https://github.com/isaac-sim/Isaac
 example.usdz
 ├── defaults.usda    # Entry point, reference gauss.usda
 ├── gauss.usda       # Volume prim with NuRec attributes
-└── example.nurec      # Compressed binary data 
+└── example.nurec    # Compressed binary data 
 ```
 To create 3DGS models in NuRec USDZ format, users typically turn to NVIDIA's [3DGRUT](https://github.com/nv-tlabs/3dgrut), which offers features such as:
 - Training 3DGS models from scratch and exporting them directly to NuRec USDZ.
