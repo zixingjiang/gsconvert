@@ -1,0 +1,21 @@
+[project]
+name = "gsconvert"
+version = "0.1.0"
+description = "A command-line tool for converting between 3DGS PLY and NVIDIA NuRec USDZ formats"
+readme = "README.md"
+authors = [
+    { name = "Zixing Jiang", email = "zixingjiang@outlook.com" }
+]
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.21.0",
+    "msgpack>=1.0.0",
+] 
+
+[project.scripts]
+gsconvert = "gsconvert.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.9.15,<0.10.0"]
+build-backend = "uv_build"
